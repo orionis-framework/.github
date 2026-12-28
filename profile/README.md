@@ -1,189 +1,113 @@
 <p align="center">
   <a href="https://orionis-framework.com/">
-    <img src="https://orionis-framework.com/favicon.svg" alt="Orionis Framework" width="140" />
-  </a>
-</p>
-
-<h1 align="center">Orionis Framework</h1>
-
-<h3 align="center">Less wiring. More building.</h3>
-
-<p align="center">
-  Async Python that connects every part of your application.
-  <br />
-  <strong>HTTP &middot; Real-time &middot; Data &middot; Automation &middot; MCP</strong>
-</p>
-
-<p align="center">
-  <a href="https://pypi.org/project/orionis/">
-    <img src="https://img.shields.io/pypi/v/orionis?style=for-the-badge&amp;color=007f8b" alt="Orionis version on PyPI" />
-  </a>
-  <a href="https://www.python.org/downloads/">
-    <img src="https://img.shields.io/badge/Python-3.14%2B-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python 3.14 or later" />
-  </a>
-  <a href="https://github.com/orionis-framework/framework">
-    <img src="https://img.shields.io/badge/HTTP-ASGI%20%7C%20RSGI-7C3AED?style=for-the-badge" alt="HTTP with ASGI and RSGI" />
-  </a>
-  <a href="https://github.com/orionis-framework/framework/blob/1.x/LICENCE">
-    <img src="https://img.shields.io/badge/Core_License-MIT-16803D?style=for-the-badge" alt="MIT-licensed core" />
+    <img src="https://raw.githubusercontent.com/orionis-framework/.github/main/profile/assets/orionis.jpg" width="100%" alt="Orionis Framework — Cosmo reaches for a shooting star" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://docs.orionis-framework.com/"><strong>Documentation</strong></a>
-  &nbsp;&bull;&nbsp;
+  <strong>Orionis is a full-stack framework for async Python.</strong><br />
+  Build APIs, serve Vue, React or Svelte pages with Inertia, and run background jobs in one project.
+</p>
+
+<p align="center">
+  <a href="https://github.com/orionis-framework/framework"><strong>Source code</strong></a> &nbsp;&nbsp;
+  <a href="https://docs.orionis-framework.com/en/getting-started/"><strong>Documentation</strong></a> &nbsp;&nbsp;
+  <a href="https://docs.orionis-framework.com/es/getting-started/"><strong>En español</strong></a> &nbsp;&nbsp;
+  <a href="https://api.orionis-framework.com/"><strong>API reference</strong></a> &nbsp;&nbsp;
   <a href="https://orionis-framework.com/"><strong>Website</strong></a>
-  &nbsp;&bull;&nbsp;
-  <a href="https://github.com/orionis-framework/framework"><strong>Source code</strong></a>
-  &nbsp;&bull;&nbsp;
-  <a href="https://github.com/orgs/orionis-framework/discussions"><strong>Community</strong></a>
 </p>
 
----
+<p align="center">
+  <a href="https://pypi.org/project/orionis/"><img src="https://img.shields.io/pypi/v/orionis?label=PyPI&amp;style=flat-square&amp;labelColor=152746&amp;color=007b91" alt="Latest Orionis release on PyPI" /></a>
+  <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/Python-3.14%2B-26659a?style=flat-square&amp;labelColor=152746&amp;logo=python&amp;logoColor=white" alt="Python 3.14 or later" /></a>
+  <a href="https://github.com/orionis-framework/framework/blob/1.x/LICENCE"><img src="https://img.shields.io/badge/License-MIT-ffce54?style=flat-square&amp;labelColor=152746" alt="Orionis core license: MIT" /></a>
+</p>
 
-## ✨ Your application is more than its endpoints
+## Run your first API
 
-An application needs more than an HTTP route. It also needs data, identity,
-file storage, background jobs, and a clear way to organize its code.
-
-**Orionis brings these pieces together in a Python framework built around
-`async/await`, explicit contracts, and integrated services.**
-
-Start with an API, a web application, or an MCP server. Build on a shared
-foundation of services and extend it with the components you need.
-
-> **Your business logic at the center. An architecture that connects everything else.**
-
-## 🧩 A shared foundation for every layer
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 HTTP and real-time communication</h3>
-      <p>Routes, controllers, and middleware with ASGI and RSGI support.
-      WebSockets and server-sent events for connected experiences.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏗️ Extensible architecture</h3>
-      <p>Dependency injection, context-scoped services,
-      service providers, and facades for a clear separation of concerns.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🗃️ An expressive data API</h3>
-      <p>An async ORM with models, relationships, and fluent queries.
-      Migrations, transactions, and data preparation tools.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔐 Identity and access control</h3>
-      <p>Authentication with sessions and API tokens.
-      Roles, permissions, and policies to define who can do what.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚙️ Background processing</h3>
-      <p>Database- or Redis-backed queues, job processing with
-      retries, and recurring command scheduling.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>☁️ Local and cloud storage</h3>
-      <p>A single storage API for local files,
-      Amazon S3, Azure Blob Storage, and Google Cloud Storage.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 MCP servers</h3>
-      <p>Expose tools, resources, and prompts to AI clients
-      using the Model Context Protocol over HTTP and STDIO.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛠️ Developer tools</h3>
-      <p>Reactor CLI, code generators, and async testing
-      with access to your application's services.</p>
-    </td>
-  </tr>
-</table>
-
-**And the everyday essentials:** caching, email, typed validation, sessions,
-Jinja2 templates, translations, logging, and exception handling.
-
-See the documentation for each integration's configuration and optional
-dependencies.
-
-## 🚀 From idea to your first application
-
-Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and
-[Git](https://git-scm.com/downloads). Orionis requires **Python 3.14 or later**.
-
-To create an API using the `slim_api` template:
+With [uv](https://docs.astral.sh/uv/getting-started/installation/) and [Git](https://git-scm.com/install/) installed, [create a Python 3.14 project](https://docs.orionis-framework.com/en/getting-started/installation/) from the [Slim API template](https://github.com/orionis-framework/skeleton/tree/slim_api_1.x).
 
 ```bash
-uvx --python 3.14 --from orionis-installer orionis new my-api --stack slim_api
-```
-
-Complete the setup wizard. Once it finishes successfully, start the development
-server from the new project directory:
-
-```bash
+uvx --python 3.14 --from orionis-installer orionis new my-api --stack slim_api --no-interaction
 cd my-api
-uv run python -B reactor serve
+uv run orionis serve
 ```
 
-Open the URL shown in your terminal.
+Open `http://127.0.0.1:8000/api/example` in your browser to check the response.
 
-**Building something else?** Run the installer without `--stack` to choose
-from the available templates.
+```json
+{
+  "message": "Orionis API is working",
+  "status": "healthy"
+}
+```
 
-[Read the installation guide →](https://docs.orionis-framework.com/en/getting-started/installation/)
+On the same server, open `/docs` to try the endpoint or `/openapi.json` to inspect its schema.
 
-## 🪐 Explore the ecosystem
+<details>
+<summary><strong>Add a route with a typed parameter</strong></summary>
 
-| Project | What you'll find |
+Append this code to `routes/api.py`. The template already imports `Route`.
+
+```python
+async def show_star(
+    star_id: int,
+) -> dict[str, int]:
+    return {"id": star_id}
+
+
+Route.get(
+    "/api/stars/{star_id:int}",
+    show_star,
+)
+```
+
+Open `/api/stars/42` to get `{"id":42}`. The `:int` constraint converts `42` to a Python integer.
+A request to `/api/stars/abc` returns `404` because it doesn't match the route.
+
+[Explore routing](https://docs.orionis-framework.com/en/http/routing/) · [Document an endpoint](https://docs.orionis-framework.com/en/openapi/operations/)
+
+</details>
+
+## Run commands with Reactor
+
+Open a second terminal in `my-api` and launch the interactive command explorer.
+
+```bash
+uv run orionis reactor
+```
+
+Search for `about`. Press `Enter` to review the command, then `Enter` again to see your Orionis version.
+
+Press `F1` for help. Start Reactor with `--lang es` for Spanish or `--plain` for numbered text prompts.
+
+[Reactor guide](https://docs.orionis-framework.com/en/console/reactor/) · [Guía de Reactor](https://docs.orionis-framework.com/es/console/reactor/)
+
+## Choose your next step
+
+| What you can do | Guides |
 | :--- | :--- |
-| [**Framework**](https://github.com/orionis-framework/framework) | The Orionis core and its components. |
-| [**Skeleton**](https://github.com/orionis-framework/skeleton) | Starter templates for new applications. |
-| [**Installer**](https://github.com/orionis-framework/installer) | The setup wizard for new applications. |
-| [**Docs**](https://github.com/orionis-framework/docs) | Guides and the documentation site. |
-| [**Web**](https://github.com/orionis-framework/web) | The project's public website. |
+| **Inertia** · Render a Vue, React or Svelte component with data from a Python controller. | [English](https://docs.orionis-framework.com/en/inertia/ "Inertia in English") · [Español](https://docs.orionis-framework.com/es/inertia/ "Inertia en español") |
+| **OpenAPI** · Describe endpoints and try requests in Swagger UI. | [English](https://docs.orionis-framework.com/en/openapi/ "OpenAPI in English") · [Español](https://docs.orionis-framework.com/es/openapi/ "OpenAPI en español") |
+| **Async ORM** · Load related models and filter queries. | [English](https://docs.orionis-framework.com/en/orm/ "Async ORM in English") · [Español](https://docs.orionis-framework.com/es/orm/ "Async ORM en español") |
+| **Authentication** · Protect routes with sessions or API tokens. | [English](https://docs.orionis-framework.com/en/authentication/ "Authentication in English") · [Español](https://docs.orionis-framework.com/es/authentication/ "Authentication en español") |
+| **Realtime** · Stream updates over WebSockets or server-sent events. | [English](https://docs.orionis-framework.com/en/realtime/ "Realtime in English") · [Español](https://docs.orionis-framework.com/es/realtime/ "Realtime en español") |
+| **Queues** · Move work to background jobs and retry failures. | [English](https://docs.orionis-framework.com/en/queues/ "Queues in English") · [Español](https://docs.orionis-framework.com/es/queues/ "Queues en español") |
+| **MCP** · Expose tools, resources and prompts over HTTP or stdio. | [English](https://docs.orionis-framework.com/en/mcp/ "MCP in English") · [Español](https://docs.orionis-framework.com/es/mcp/ "MCP en español") |
+| **Testing** · Test async code with services from your application. | [English](https://docs.orionis-framework.com/en/testing/ "Testing in English") · [Español](https://docs.orionis-framework.com/es/testing/ "Testing en español") |
 
-[Browse all repositories →](https://github.com/orgs/orionis-framework/repositories)
+## Explore the repositories
 
-## 🤝 The next improvement could start with you
+- **Core and starters** · [Framework](https://github.com/orionis-framework/framework) · [Installer](https://github.com/orionis-framework/installer) · [Application templates](https://github.com/orionis-framework/skeleton)
+- **Client tools** · [Vite plugin](https://github.com/orionis-framework/plugin-vite) · [Realtime client](https://github.com/orionis-framework/realtime-client) · [MCP Inspector](https://github.com/orionis-framework/mcp-inspector)
+- **Documentation and web** · [Guides](https://github.com/orionis-framework/docs) · [Website](https://github.com/orionis-framework/web)
 
-Try Orionis, share what you build, and help us improve the experience
-of building with Python.
+## Get involved
 
-**Found a problem?** Open an
-[issue](https://github.com/orionis-framework/framework/issues)
-with steps to reproduce it and the versions you used.
+<a href="https://orionis-framework.com/en/cosmo/"><img align="right" width="78" src="https://raw.githubusercontent.com/orionis-framework/.github/main/profile/assets/cosmo-wave.webp" alt="Meet Cosmo, the Orionis mascot" /></a>
 
-**Have a question or an idea?** Join the conversation in
-[Discussions](https://github.com/orgs/orionis-framework/discussions).
+Ask a question or share what you're building in [Discussions](https://github.com/orgs/orionis-framework/discussions).
 
-We welcome contributions to code, documentation, examples, and tests.
-For larger changes, please share your proposal first.
+When [reporting a bug](https://github.com/orionis-framework/framework/issues), share a minimal example and your Python and Orionis versions.
 
----
-
-<p align="center">
-  <strong>Your idea deserves to become an application.</strong>
-  <br />
-  Build it with Orionis.
-</p>
-
-<p align="center">
-  <a href="https://github.com/orionis-framework/framework">⭐ Support the project with a star</a>
-  &nbsp;&bull;&nbsp;
-  <a href="https://github.com/sponsors/rmunate">💜 Sponsor its development</a>
-</p>
-
-<p align="center">
-  <sub>
-    The Orionis core is distributed under the
-    <a href="https://github.com/orionis-framework/framework/blob/1.x/LICENCE">MIT</a> license.
-    Check each repository's license for the terms that apply to its files.
-  </sub>
-</p>
+[Read the contribution guide](https://docs.orionis-framework.com/en/contribute/guide/) · [Guía de contribución](https://docs.orionis-framework.com/es/contribute/guide/) · [Sponsor Orionis](https://github.com/sponsors/rmunate)
